@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102c29">
+  <title>Świąteczne losowanie</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./config.js"></script>
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <main class="shell">
+    <header class="top"><span class="brand">✳ ŚWIĄTECZNE LOSOWANIE</span><span class="year">2026</span></header>
+    <section class="card" aria-labelledby="title">
+      <div class="ornament" aria-hidden="true">✦ &nbsp; ✳ &nbsp; ✦</div>
+      <p class="eyebrow">JAGODA · SANDRA · WIKTORIA · PIOTR · MIKOŁAJ</p>
+      <h1 id="title">Komu robisz<br><em>prezent?</em></h1>
+      <p class="intro">Wybierz swoje imię i odkryj osobę, dla której przygotujesz prezent. Każdy losuje tylko raz.</p>
+      <div id="loading" class="loading" role="status">Łączę z losowaniem…</div>
+      <div id="picker" hidden>
+        <label for="person">Twoje imię</label>
+        <select id="person"><option value="">Wybierz imię</option></select>
+        <button id="draw" type="button" disabled>Odkryj osobę</button>
+        <p class="hint">Wynik pojawi się tylko na Twoim ekranie. Zapisz go sobie.</p>
+      </div>
+      <div id="result" class="result" hidden>
+        <p class="result-label">Przygotowujesz prezent dla</p>
+        <p id="recipient" class="recipient"></p>
+        <p class="result-note">Ciii… nie zdradzaj! Wynik zostanie zapamiętany na tym telefonie.</p>
+        <button id="hide-result" type="button" class="secondary">Ukryj wynik</button>
+      </div>
+      <div id="returning" hidden><p>Masz już zapisany wynik na tym telefonie.</p><button id="show-result" type="button">Pokaż mój wynik</button></div>
+      <p id="message" class="message" role="alert" hidden></p>
+    </section>
+    <footer><span id="progress">0 z 5 osób wylosowało</span><span>Miłych prezentów ♡</span></footer>
+  </main>
+</body>
+</html>
