@@ -1,0 +1,2 @@
+CREATE TABLE draw_state (id INTEGER PRIMARY KEY CHECK(id = 1), mapping TEXT NOT NULL);
+CREATE TABLE claims (name TEXT PRIMARY KEY, claimed_at TEXT NOT NULL);
